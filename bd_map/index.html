@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangladesh Map (Advanced Search)</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <style>
+        html, body { height: 100%; margin: 0; padding: 0; font-family: sans-serif; }
+        #map { width: 100%; height: 100%; }
+        .filter-control {
+            position: absolute; top: 10px; right: 10px; z-index: 1000;
+            background-color: white; padding: 10px; border-radius: 5px;
+            box-shadow: 0 1px 5px rgba(0,0,0,0.65);
+            max-height: 95vh; overflow-y: auto;
+        }
+        .filter-control label { font-weight: bold; display: block; margin-bottom: 5px; }
+        .filter-control select { width: 220px; margin-bottom: 10px; }
+        select[multiple] { height: 100px; }
+        .search-container {
+            display: flex;
+            margin-bottom: 10px;
+        }
+        .search-container input {
+            flex-grow: 1;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="map"></div>
+
+    <div class="filter-control">
+        <label for="admin-level">Colorize by Admin Level:</label>
+        <select id="admin-level">
+            <option value="none">Show Boundaries Only</option>
+            <option value="ADM1_EN">ADM1 (Division)</option>
+            <option value="ADM2_EN">ADM2 (District)</option>
+            <option value="ADM3_EN">ADM3 (Upazila)</option>
+        </select>
+        
+        <label for="district-select">Filter/Highlight Districts (ADM2):</label>
+        <select id="district-select" multiple></select>
+        
+        <label for="upazila-select">Filter/Highlight Upazilas (ADM3):</label>
+        <select id="upazila-select" multiple></select>
+
+        <label for="adm4-search-box">Highlight ADM4 by Name (comma-separated):</label>
+        <div class="search-container">
+            <input type="text" id="adm4-search-box" placeholder='e.g. "Sakhipur", Chhaygaon'>
+            <button id="adm4-search-button">Find</button>
+        </div>
+
+        <label for="adm4-select">Highlight Areas (ADM4):</label>
+        <select id="adm4-select" multiple></select>
+    </div>
+
+    <script>
+        // --- 1. INITIALIZE THE MAP ---
+        const map = L.map('map').setView([23.6850, 90.3563], 7);
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+        }).addTo(map);
+
+        // --- 2. GLOBAL VARIABLES ---
+        let geojsonLayer, geojsonData;
+        let highlightedDistricts = []; 
+        let highlightedUpazilas = [];
+        let highlightedAdm4s = [];
+
+        // --- 3. DATA LOADING AND INITIAL SETUP ---
+        fetch('bangladesh_adm4.geojson')
+            .then(response => response.json())
+            .then(data => {
+                geojsonData = data;
+                populateDistrictFilter();
+                updateUpazilaFilter([]);
+                updateAdm4Filter([], []);
+                initializeMapLayer();
+            })
+            .catch(error => console.error('Error loading GeoJSON:', error));
+        
+        // --- FILTER POPULATION FUNCTIONS (CASCADING LOGIC) ---
+        function populateDistrictFilter() {
+            const districtSelect = document.getElementById('district-select');
+            const districts = [...new Set(geojsonData.features.map(f => f.properties.ADM2_EN))].sort();
+            districts.forEach(name => { if (name) districtSelect.add(new Option(name, name)); });
+        }
+        function updateUpazilaFilter(selectedDistricts) {
+            const upazilaSelect = document.getElementById('upazila-select');
+            upazilaSelect.innerHTML = '';
+            if (!geojsonData) return;
+            const features = (selectedDistricts.length === 0) ? geojsonData.features : geojsonData.features.filter(f => selectedDistricts.includes(f.properties.ADM2_EN));
+            const upazilas = [...new Set(features.map(f => f.properties.ADM3_EN))].sort();
+            upazilas.forEach(name => { if (name) upazilaSelect.add(new Option(name, name)); });
+        }
+        function updateAdm4Filter(selectedUpazilas, selectedDistricts) {
+            const adm4Select = document.getElementById('adm4-select');
+            adm4Select.innerHTML = '';
+            if (!geojsonData) return;
+            let features = geojsonData.features;
+            if (selectedDistricts.length > 0) features = features.filter(f => selectedDistricts.includes(f.properties.ADM2_EN));
+            if (selectedUpazilas.length > 0) features = features.filter(f => selectedUpazilas.includes(f.properties.ADM3_EN));
+            const adm4s = [...new Set(features.map(f => f.properties.ADM4_EN))].sort();
+            adm4s.forEach(name => { if (name) adm4Select.add(new Option(name, name)); });
+        }
+
+        // --- 4. HIERARCHICAL STYLING LOGIC ---
+        function getFeatureStyle(feature) {
+            const props = feature.properties;
+            const isDistrictSelected = highlightedDistricts.length > 0;
+            const isUpazilaSelected = highlightedUpazilas.length > 0;
+            if (highlightedAdm4s.includes(props.ADM4_EN)) {
+                const districtContextOk = !isDistrictSelected || highlightedDistricts.includes(props.ADM2_EN);
+                const upazilaContextOk = !isUpazilaSelected || highlightedUpazilas.includes(props.ADM3_EN);
+                if (districtContextOk && upazilaContextOk) return { fillColor: '#f44336', fillOpacity: 0.8, weight: 1.5, color: '#f44336' };
+            }
+            if (highlightedUpazilas.includes(props.ADM3_EN)) {
+                const districtContextOk = !isDistrictSelected || highlightedDistricts.includes(props.ADM2_EN);
+                if (districtContextOk) return { fillColor: '#ff9800', fillOpacity: 0.7, weight: 0.8, color: '#333' };
+            }
+            if (highlightedDistricts.includes(props.ADM2_EN)) {
+                return { fillColor: '#ffeb3b', fillOpacity: 0.7, weight: 0.8, color: '#333' };
+            }
+            const groupByField = document.getElementById('admin-level').value;
+            if (groupByField !== 'none') {
+                const colorPalette = ['#a6cee3', '#1f78b4', '#b2df8a', '#33a02c', '#fb9a99', '#e31a1c', '#fdbf6f', '#ff7f00'];
+                const uniqueValues = [...new Set(geojsonData.features.map(f => f.properties[groupByField]))];
+                const colorIndex = uniqueValues.indexOf(props[groupByField]);
+                return { fillColor: colorPalette[colorIndex % colorPalette.length], fillOpacity: 0.6, weight: 0.8, color: '#333' };
+            }
+            return { fillColor: 'transparent', fillOpacity: 0.6, weight: 0.8, color: '#333' };
+        }
+        
+        function initializeMapLayer() {
+            function onEachFeature(feature, layer) {
+                const props = feature.properties;
+                layer.bindPopup(`<b>ADM4: ${props.ADM4_EN||'N/A'}</b><br>ADM3: ${props.ADM3_EN||'N/A'}<br>ADM2: ${props.ADM2_EN||'N/A'}<br>ADM1: ${props.ADM1_EN||'N/A'}`);
+                layer.on({ mouseover: e => e.target.setStyle({ weight: 2.5, color: '#000' }), mouseout: e => geojsonLayer.resetStyle(e.target) });
+            }
+            geojsonLayer = L.geoJSON(geojsonData, { style: getFeatureStyle, onEachFeature: onEachFeature }).addTo(map);
+        }
+
+        // --- 5. EVENT LISTENERS ---
+        function getSelectedValues(selectElement) {
+            return Array.from(selectElement.selectedOptions).map(option => option.value);
+        }
+
+        const districtSelect = document.getElementById('district-select');
+        const upazilaSelect = document.getElementById('upazila-select');
+        const adm4Select = document.getElementById('adm4-select');
+        const adminLevelSelect = document.getElementById('admin-level');
+        const searchBox = document.getElementById('adm4-search-box');
+        const searchButton = document.getElementById('adm4-search-button');
+
+        adminLevelSelect.addEventListener('change', function() {
+            [districtSelect, upazilaSelect, adm4Select].forEach(sel => sel.selectedIndex = -1);
+            searchBox.value = '';
+            highlightedDistricts = []; highlightedUpazilas = []; highlightedAdm4s = [];
+            updateUpazilaFilter([]); updateAdm4Filter([], []);
+            geojsonLayer.setStyle(getFeatureStyle);
+        });
+
+        districtSelect.addEventListener('change', function() {
+            highlightedDistricts = getSelectedValues(this);
+            upazilaSelect.selectedIndex = -1; adm4Select.selectedIndex = -1;
+            searchBox.value = '';
+            highlightedUpazilas = []; highlightedAdm4s = [];
+            updateUpazilaFilter(highlightedDistricts);
+            updateAdm4Filter([], highlightedDistricts);
+            geojsonLayer.setStyle(getFeatureStyle);
+        });
+
+        upazilaSelect.addEventListener('change', function() {
+            highlightedUpazilas = getSelectedValues(this);
+            adm4Select.selectedIndex = -1; searchBox.value = '';
+            highlightedAdm4s = [];
+            updateAdm4Filter(highlightedUpazilas, highlightedDistricts);
+            geojsonLayer.setStyle(getFeatureStyle);
+        });
+        
+        adm4Select.addEventListener('change', function() {
+            highlightedAdm4s = getSelectedValues(this);
+            searchBox.value = '';
+            geojsonLayer.setStyle(getFeatureStyle);
+        });
+        
+        searchButton.addEventListener('click', function() {
+            // 1. Get and process the search terms, now handling quotes
+            const searchTerms = searchBox.value
+                .split(',')
+                .map(term => term.trim().replace(/^"|"$/g, '').toLowerCase())
+                .filter(term => term.length > 0);
+
+            if (searchTerms.length === 0) {
+                 adm4Select.selectedIndex = -1;
+                 highlightedAdm4s = [];
+                 geojsonLayer.setStyle(getFeatureStyle);
+                 return;
+            }
+
+            // 2. Determine the current filter context
+            let contextualFeatures = geojsonData.features;
+            if (highlightedDistricts.length > 0) contextualFeatures = contextualFeatures.filter(f => highlightedDistricts.includes(f.properties.ADM2_EN));
+            if (highlightedUpazilas.length > 0) contextualFeatures = contextualFeatures.filter(f => highlightedUpazilas.includes(f.properties.ADM3_EN));
+
+            // 3. Find features within that context that match the search terms
+            const foundFeatures = contextualFeatures.filter(f =>
+                f.properties.ADM4_EN && searchTerms.includes(f.properties.ADM4_EN.toLowerCase())
+            );
+            const foundAdm4Names = foundFeatures.map(f => f.properties.ADM4_EN);
+            
+            // 4. Update the global state
+            highlightedAdm4s = foundAdm4Names;
+
+            // 5. Sync the ADM4 multi-select list box
+            for (const option of adm4Select.options) {
+                option.selected = foundAdm4Names.includes(option.value);
+            }
+
+            // 6. Update the map highlighting
+            geojsonLayer.setStyle(getFeatureStyle);
+        });
+    </script>
+
+</body>
+</html>

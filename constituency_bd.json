@@ -1,0 +1,4803 @@
+[
+  {
+    "complete": "no",
+    "constituency_no": 19,
+    "constituency_name": "Rangpur-1",
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "area": {
+      "upazila": [
+        "Gangachara"
+      ],
+      "union": [],
+      "ward": [
+        "1-8"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 21,
+    "constituency_name": "Rangpur-3",
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "area": {
+      "upazila": [
+        "Rangpur Sadar"
+      ],
+      "union": [],
+      "ward": [
+        "9-33"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 177,
+    "constituency_name": "Dhaka-4",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "7 wards of DSCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 178,
+    "constituency_name": "Dhaka-5",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [
+        "4 union parishads"
+      ],
+      "ward": [
+        "5 wards of DSCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 179,
+    "constituency_name": "Dhaka-6",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "11 wards of DSCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 180,
+    "constituency_name": "Dhaka-7",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "13 wards of DSCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 181,
+    "constituency_name": "Dhaka-8",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "15 wards of DSCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 182,
+    "constituency_name": "Dhaka-9",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [
+        "3 union parishads"
+      ],
+      "ward": [
+        "12 wards of DSCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 183,
+    "constituency_name": "Dhaka-10",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "6 wards of DSCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 184,
+    "constituency_name": "Dhaka-11",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "9 wards of DNCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 185,
+    "constituency_name": "Dhaka-12",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "6 wards of DNCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 186,
+    "constituency_name": "Dhaka-13",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "7 wards of DNCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 187,
+    "constituency_name": "Dhaka-14",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [
+        "Savar"
+      ],
+      "union": [],
+      "ward": [
+        "6 wards of DNCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 188,
+    "constituency_name": "Dhaka-15",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "4 wards of DNCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 189,
+    "constituency_name": "Dhaka-16",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "4 wards of DNCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 190,
+    "constituency_name": "Dhaka-17",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "4 wards of DNCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 191,
+    "constituency_name": "Dhaka-18",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "14 wards of DNCC"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 195,
+    "constituency_name": "Gazipur-2",
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "Gazipur City Corporation ward 19-39",
+        "Gazipur City Corporation ward 43-57"
+      ]
+    }
+  },
+  {
+    "complete": "no",
+    "constituency_no": 196,
+    "constituency_name": "Gazipur-3",
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "area": {
+      "upazila": [
+        "Sreepur"
+      ],
+      "union": [
+        "3 unions of Gazipur Sadar Upazila"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 1,
+    "constituency_name": "Panchagarh-1",
+    "division": "Rangpur",
+    "district": "Panchagarh",
+    "area": {
+      "upazila": [
+        "Panchagarh Sadar",
+        "Tentulia",
+        "Atwari"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 2,
+    "constituency_name": "Panchagarh-2",
+    "division": "Rangpur",
+    "district": "Panchagarh",
+    "area": {
+      "upazila": [
+        "Debiganj",
+        "Boda"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 3,
+    "constituency_name": "Thakurgaon-1",
+    "division": "Rangpur",
+    "district": "Thakurgaon",
+    "area": {
+      "upazila": [
+        "Thakurgaon Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 4,
+    "constituency_name": "Thakurgaon-2",
+    "division": "Rangpur",
+    "district": "Thakurgaon",
+    "area": {
+      "upazila": [
+        "Baliadangi",
+        "Haripur"
+      ],
+      "union": [
+        "Dharmaghar",
+        "Kashipur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 5,
+    "constituency_name": "Thakurgaon-3",
+    "division": "Rangpur",
+    "district": "Thakurgaon",
+    "area": {
+      "upazila": [
+        "Pirganj",
+        "Ranisankail"
+      ],
+      "union": [
+        "Bachor",
+        "Hossain Gaon",
+        "Lehemba",
+        "Nonduar",
+        "Nekmarad",
+        "Rator"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 6,
+    "constituency_name": "Dinajpur-1",
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "area": {
+      "upazila": [
+        "Birganj",
+        "Kaharole"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 7,
+    "constituency_name": "Dinajpur-2",
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "area": {
+      "upazila": [
+        "Biral",
+        "Bochaganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 8,
+    "constituency_name": "Dinajpur-3",
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "area": {
+      "upazila": [
+        "Dinajpur Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 9,
+    "constituency_name": "Dinajpur-4",
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "area": {
+      "upazila": [
+        "Chirirbandar",
+        "Khansama"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 10,
+    "constituency_name": "Dinajpur-5",
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "area": {
+      "upazila": [
+        "Fulbari",
+        "Parbatipur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 11,
+    "constituency_name": "Dinajpur-6",
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "area": {
+      "upazila": [
+        "Nawabganj",
+        "Birampur",
+        "Hakimpur",
+        "Ghoraghat"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 12,
+    "constituency_name": "Nilphamari-1",
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "area": {
+      "upazila": [
+        "Dimla",
+        "Domar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 13,
+    "constituency_name": "Nilphamari-2",
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "area": {
+      "upazila": [
+        "Nilphamari Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 14,
+    "constituency_name": "Nilphamari-3",
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "area": {
+      "upazila": [
+        "Jaldhaka"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 15,
+    "constituency_name": "Nilphamari-4",
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "area": {
+      "upazila": [
+        "Saidpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 16,
+    "constituency_name": "Lalmonirhat-1",
+    "division": "Rangpur",
+    "district": "Lalmonirhat",
+    "area": {
+      "upazila": [
+        "Patgram",
+        "Hatibandha"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 17,
+    "constituency_name": "Lalmonirhat-2",
+    "division": "Rangpur",
+    "district": "Lalmonirhat",
+    "area": {
+      "upazila": [
+        "Aditmari",
+        "Kaliganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 18,
+    "constituency_name": "Lalmonirhat-3",
+    "division": "Rangpur",
+    "district": "Lalmonirhat",
+    "area": {
+      "upazila": [
+        "Lalmonirhat Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 20,
+    "constituency_name": "Rangpur-2",
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "area": {
+      "upazila": [
+        "Badarganj",
+        "Taraganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 22,
+    "constituency_name": "Rangpur-4",
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "area": {
+      "upazila": [
+        "Kaunia",
+        "Pirgachha"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 23,
+    "constituency_name": "Rangpur-5",
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "area": {
+      "upazila": [
+        "Mitha Pukur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 24,
+    "constituency_name": "Rangpur-6",
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "area": {
+      "upazila": [
+        "Pirganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 25,
+    "constituency_name": "Kurigram-1",
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "area": {
+      "upazila": [
+        "Bhurungamari",
+        "Nageshwari"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 26,
+    "constituency_name": "Kurigram-2",
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "area": {
+      "upazila": [
+        "Kurigram Sadar",
+        "Rajarhat",
+        "Phulbari"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 27,
+    "constituency_name": "Kurigram-3",
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "area": {
+      "upazila": [
+        "Ulipur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 28,
+    "constituency_name": "Kurigram-4",
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "area": {
+      "upazila": [
+        "Raumari",
+        "Char Rajibpur",
+        "Chilmari",
+        "Ulipur"
+      ],
+      "union": [
+        "Ashtamir Char",
+        "Nayerhat",
+        "Saheber Alga"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 29,
+    "constituency_name": "Gaibandha-1",
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "area": {
+      "upazila": [
+        "Sundarganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 30,
+    "constituency_name": "Gaibandha-2",
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "area": {
+      "upazila": [
+        "Gaibandha Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 31,
+    "constituency_name": "Gaibandha-3",
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "area": {
+      "upazila": [
+        "Palashbari",
+        "Sadullapur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 32,
+    "constituency_name": "Gaibandha-4",
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "area": {
+      "upazila": [
+        "Gobindaganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 33,
+    "constituency_name": "Gaibandha-5",
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "area": {
+      "upazila": [
+        "Saghatta",
+        "Fulchhari"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 34,
+    "constituency_name": "Joypurhat-1",
+    "division": "Rajshahi",
+    "district": "Joypurhat",
+    "area": {
+      "upazila": [
+        "Joypurhat Sadar",
+        "Panchbibi"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 35,
+    "constituency_name": "Joypurhat-2",
+    "division": "Rajshahi",
+    "district": "Joypurhat",
+    "area": {
+      "upazila": [
+        "Akkelpur",
+        "Kalai",
+        "Khetlal"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 36,
+    "constituency_name": "Bogra-1",
+    "division": "Rajshahi",
+    "district": "Bogra",
+    "area": {
+      "upazila": [
+        "Sariakandi",
+        "Sonatola"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 37,
+    "constituency_name": "Bogra-2",
+    "division": "Rajshahi",
+    "district": "Bogra",
+    "area": {
+      "upazila": [
+        "Shibganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 38,
+    "constituency_name": "Bogra-3",
+    "division": "Rajshahi",
+    "district": "Bogra",
+    "area": {
+      "upazila": [
+        "Adamdighi",
+        "Dhupchanchia"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 39,
+    "constituency_name": "Bogra-4",
+    "division": "Rajshahi",
+    "district": "Bogra",
+    "area": {
+      "upazila": [
+        "Kahaloo",
+        "Nandigram"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 40,
+    "constituency_name": "Bogra-5",
+    "division": "Rajshahi",
+    "district": "Bogra",
+    "area": {
+      "upazila": [
+        "Sherpur",
+        "Dhunat"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 41,
+    "constituency_name": "Bogra-6",
+    "division": "Rajshahi",
+    "district": "Bogra",
+    "area": {
+      "upazila": [
+        "Bogra Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 42,
+    "constituency_name": "Bogra-7",
+    "division": "Rajshahi",
+    "district": "Bogra",
+    "area": {
+      "upazila": [
+        "Gabtali",
+        "Shajahanpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 43,
+    "constituency_name": "Nawabganj-1",
+    "division": "Rajshahi",
+    "district": "Nawabganj",
+    "area": {
+      "upazila": [
+        "Shibganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 44,
+    "constituency_name": "Nawabganj-2",
+    "division": "Rajshahi",
+    "district": "Nawabganj",
+    "area": {
+      "upazila": [
+        "Bholahat",
+        "Gomastapur",
+        "Nachole"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 45,
+    "constituency_name": "Nawabganj-3",
+    "division": "Rajshahi",
+    "district": "Nawabganj",
+    "area": {
+      "upazila": [
+        "Nawabganj Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 46,
+    "constituency_name": "Naogaon-1",
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "area": {
+      "upazila": [
+        "Sapahar",
+        "Porsha",
+        "Niamatpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 47,
+    "constituency_name": "Naogaon-2",
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "area": {
+      "upazila": [
+        "Patnitala",
+        "Dhamoirhat"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 48,
+    "constituency_name": "Naogaon-3",
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "area": {
+      "upazila": [
+        "Mahadebpur",
+        "Badalgachhi"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 49,
+    "constituency_name": "Naogaon-4",
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "area": {
+      "upazila": [
+        "Manda"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 50,
+    "constituency_name": "Naogaon-5",
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "area": {
+      "upazila": [
+        "Naogaon Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 51,
+    "constituency_name": "Naogaon-6",
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "area": {
+      "upazila": [
+        "Raninagar",
+        "Atrai"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 52,
+    "constituency_name": "Rajshahi-1",
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "area": {
+      "upazila": [
+        "Tanore",
+        "Godagari"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 53,
+    "constituency_name": "Rajshahi-2",
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "area": {
+      "upazila": [
+        "Shah Makhdum",
+        "Rajpara",
+        "Boalia",
+        "Matihar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 54,
+    "constituency_name": "Rajshahi-3",
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "area": {
+      "upazila": [
+        "Mohanpur",
+        "Paba"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 55,
+    "constituency_name": "Rajshahi-4",
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "area": {
+      "upazila": [
+        "Bagmara"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 56,
+    "constituency_name": "Rajshahi-5",
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "area": {
+      "upazila": [
+        "Durgapur",
+        "Puthia"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 57,
+    "constituency_name": "Rajshahi-6",
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "area": {
+      "upazila": [
+        "Charghat",
+        "Bagha"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 58,
+    "constituency_name": "Natore-1",
+    "division": "Rajshahi",
+    "district": "Natore",
+    "area": {
+      "upazila": [
+        "Bagati Para",
+        "Lalpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 59,
+    "constituency_name": "Natore-2",
+    "division": "Rajshahi",
+    "district": "Natore",
+    "area": {
+      "upazila": [
+        "Natore Sadar",
+        "Naldanga"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 60,
+    "constituency_name": "Natore-3",
+    "division": "Rajshahi",
+    "district": "Natore",
+    "area": {
+      "upazila": [
+        "Singra"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 61,
+    "constituency_name": "Natore-4",
+    "division": "Rajshahi",
+    "district": "Natore",
+    "area": {
+      "upazila": [
+        "Baraigram",
+        "Gurudaspur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 62,
+    "constituency_name": "Sirajganj-1",
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "area": {
+      "upazila": [
+        "Kazipur"
+      ],
+      "union": [
+        "Baghbati",
+        "Bahuli",
+        "Mechhra",
+        "Ratankandi",
+        "Chhongachha"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 63,
+    "constituency_name": "Sirajganj-2",
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "area": {
+      "upazila": [
+        "Kamarkhanda",
+        "Sirajganj Sadar"
+      ],
+      "union": [
+        "Kalia Haripur",
+        "Kaoakola",
+        "Khoksabari",
+        "Saidabad",
+        "Shialkul"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 64,
+    "constituency_name": "Sirajganj-3",
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "area": {
+      "upazila": [
+        "Royganj",
+        "Tarash"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 65,
+    "constituency_name": "Sirajganj-4",
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "area": {
+      "upazila": [
+        "Ullah Para"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 66,
+    "constituency_name": "Sirajganj-5",
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "area": {
+      "upazila": [
+        "Belkuchi",
+        "Chauhali"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 67,
+    "constituency_name": "Sirajganj-6",
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "area": {
+      "upazila": [
+        "Shahjadpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 68,
+    "constituency_name": "Pabna-1",
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "area": {
+      "upazila": [
+        "Santhia",
+        "Bera"
+      ],
+      "union": [
+        "Chakla",
+        "Haturia Nakalia",
+        "Kytola",
+        "Nutan Bharenga"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 69,
+    "constituency_name": "Pabna-2",
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "area": {
+      "upazila": [
+        "Sujanagar"
+      ],
+      "union": [
+        "Dhalar Char",
+        "Jatsakhni",
+        "Masundia",
+        "Puran Bharenga",
+        "Ruppur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 70,
+    "constituency_name": "Pabna-3",
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "area": {
+      "upazila": [
+        "Bhangura",
+        "Chatmohar",
+        "Faridpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 71,
+    "constituency_name": "Pabna-4",
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "area": {
+      "upazila": [
+        "Atgharia",
+        "Ishwardi"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 72,
+    "constituency_name": "Pabna-5",
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "area": {
+      "upazila": [
+        "Pabna Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 73,
+    "constituency_name": "Meherpur-1",
+    "division": "Khulna",
+    "district": "Meherpur",
+    "area": {
+      "upazila": [
+        "Meherpur Sadar",
+        "Mujib Nagar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 74,
+    "constituency_name": "Meherpur-2",
+    "division": "Khulna",
+    "district": "Meherpur",
+    "area": {
+      "upazila": [
+        "Gangni"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 75,
+    "constituency_name": "Kushtia-1",
+    "division": "Khulna",
+    "district": "Kushtia",
+    "area": {
+      "upazila": [
+        "Daulatpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 76,
+    "constituency_name": "Kushtia-2",
+    "division": "Khulna",
+    "district": "Kushtia",
+    "area": {
+      "upazila": [
+        "Mirpur",
+        "Bheramara"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 77,
+    "constituency_name": "Kushtia-3",
+    "division": "Khulna",
+    "district": "Kushtia",
+    "area": {
+      "upazila": [
+        "Kushtia Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 78,
+    "constituency_name": "Kushtia-4",
+    "division": "Khulna",
+    "district": "Kushtia",
+    "area": {
+      "upazila": [
+        "Khoksa",
+        "Kumarkhali"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 79,
+    "constituency_name": "Chuadanga-1",
+    "division": "Khulna",
+    "district": "Chuadanga",
+    "area": {
+      "upazila": [
+        "Alamdanga"
+      ],
+      "union": [
+        "Alokdia",
+        "Chuadanga Paurashava",
+        "Kutubpur",
+        "Mominpur",
+        "Padmabila",
+        "Shankar Chandra"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 80,
+    "constituency_name": "Chuadanga-2",
+    "division": "Khulna",
+    "district": "Chuadanga",
+    "area": {
+      "upazila": [
+        "Damurhuda",
+        "Jiban Nagar"
+      ],
+      "union": [
+        "Begampur",
+        "Titudaha"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 81,
+    "constituency_name": "Jhenaidah-1",
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "area": {
+      "upazila": [
+        "Shailkupa"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 82,
+    "constituency_name": "Jhenaidah-2",
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "area": {
+      "upazila": [
+        "Harinakunda"
+      ],
+      "union": [
+        "Dogachhi",
+        "Ganna",
+        "Halidhani",
+        "Harishankarpur",
+        "Jhenaidah Paura",
+        "Kalicharanpur",
+        "Kumrabaria",
+        "Madhubati",
+        "Padmakar",
+        "Paglakanai",
+        "Porahati",
+        "Sadhuhati",
+        "Saganna",
+        "Surat"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 83,
+    "constituency_name": "Jhenaidah-3",
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "area": {
+      "upazila": [
+        "Maheshpur",
+        "Kotchandpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 84,
+    "constituency_name": "Jhenaidah-4",
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "area": {
+      "upazila": [
+        "Kaliganj"
+      ],
+      "union": [
+        "Fursandi",
+        "Ghorshal",
+        "Moharajpur",
+        "Naldanga"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 85,
+    "constituency_name": "Jessore-1",
+    "division": "Khulna",
+    "district": "Jessore",
+    "area": {
+      "upazila": [
+        "Sharsha"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 86,
+    "constituency_name": "Jessore-2",
+    "division": "Khulna",
+    "district": "Jessore",
+    "area": {
+      "upazila": [
+        "Chaugachha",
+        "Jhikargachha"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 87,
+    "constituency_name": "Jessore-3",
+    "division": "Khulna",
+    "district": "Jessore",
+    "area": {
+      "upazila": [],
+      "union": [
+        "Arabpur",
+        "Chanchra",
+        "Churamankati",
+        "Diara",
+        "Fathehpur",
+        "Haibatpur",
+        "Ichhali",
+        "Jessore Paurasha",
+        "Kachua",
+        "Kashimpur",
+        "Lebutala",
+        "Narendrapur",
+        "Noapara",
+        "Ramnagar",
+        "Upasahar"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 88,
+    "constituency_name": "Jessore-4",
+    "division": "Khulna",
+    "district": "Jessore",
+    "area": {
+      "upazila": [
+        "Bagher Para",
+        "Abhaynagar"
+      ],
+      "union": [
+        "Basundia"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 89,
+    "constituency_name": "Jessore-5",
+    "division": "Khulna",
+    "district": "Jessore",
+    "area": {
+      "upazila": [
+        "Manirampur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 90,
+    "constituency_name": "Jessore-6",
+    "division": "Khulna",
+    "district": "Jessore",
+    "area": {
+      "upazila": [
+        "Keshabpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 91,
+    "constituency_name": "Magura-1",
+    "division": "Khulna",
+    "district": "Magura",
+    "area": {
+      "upazila": [
+        "Sreepur"
+      ],
+      "union": [
+        "Atharakhada",
+        "Bagia",
+        "Chaulia",
+        "Hazipur",
+        "Hazrapur",
+        "Jagdal",
+        "Kasundi",
+        "Maghi",
+        "Magura Paurasha",
+        "Raghab Dair"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 92,
+    "constituency_name": "Magura-2",
+    "division": "Khulna",
+    "district": "Magura",
+    "area": {
+      "upazila": [
+        "Mohammadpur"
+      ],
+      "union": [
+        "Birail Palita",
+        "Gopalgram",
+        "Kuchiamora",
+        "Satrujitpur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 93,
+    "constituency_name": "Narail-1",
+    "division": "Khulna",
+    "district": "Narail",
+    "area": {
+      "upazila": [
+        "Kalia"
+      ],
+      "union": [
+        "Bhadrabila",
+        "Bichhali",
+        "Kalora",
+        "Shaikhati",
+        "Singasolpur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 94,
+    "constituency_name": "Narail-2",
+    "division": "Khulna",
+    "district": "Narail",
+    "area": {
+      "upazila": [
+        "Lohagara",
+        "Narail Sadar"
+      ],
+      "union": [
+        "Auria",
+        "Banshgram",
+        "Chandibarpur",
+        "Habakhali",
+        "Maij Para Union",
+        "Mulia",
+        "Narail Paurashav",
+        "Sahabad Union",
+        "Tularampur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 95,
+    "constituency_name": "Bagerhat-1",
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "area": {
+      "upazila": [
+        "Chitalmari",
+        "Fakirhat",
+        "Mollahat"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 96,
+    "constituency_name": "Bagerhat-2",
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "area": {
+      "upazila": [
+        "Bagerhat Sadar",
+        "Kachua"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 97,
+    "constituency_name": "Bagerhat-3",
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "area": {
+      "upazila": [
+        "Mongla",
+        "Rampal"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 98,
+    "constituency_name": "Bagerhat-4",
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "area": {
+      "upazila": [
+        "Morrelganj",
+        "Sarankhola"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 99,
+    "constituency_name": "Khulna-1",
+    "division": "Khulna",
+    "district": "Khulna",
+    "area": {
+      "upazila": [
+        "Dacope",
+        "Batiaghata"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 100,
+    "constituency_name": "Khulna-2",
+    "division": "Khulna",
+    "district": "Khulna",
+    "area": {
+      "upazila": [
+        "Khulna Sadar",
+        "Sonadanga"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 101,
+    "constituency_name": "Khulna-3",
+    "division": "Khulna",
+    "district": "Khulna",
+    "area": {
+      "upazila": [],
+      "union": [
+        "Aranghata",
+        "Jugipole"
+      ],
+      "ward": [
+        "Ward No-01",
+        "Ward No-02 (part)",
+        "Ward No-02 (part)",
+        "Ward No-03",
+        "Ward No-04",
+        "Ward No-05",
+        "Ward No-06",
+        "Ward No-07",
+        "Ward No-08",
+        "Ward No-09",
+        "Ward No-10",
+        "Ward No-11",
+        "Ward No-12",
+        "Ward No-13",
+        "Ward No-14",
+        "Ward No-15"
+      ]
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 102,
+    "constituency_name": "Khulna-4",
+    "division": "Khulna",
+    "district": "Khulna",
+    "area": {
+      "upazila": [
+        "Rupsa",
+        "Terokhada"
+      ],
+      "union": [
+        "Barakpur",
+        "Dighalia",
+        "Gazir Hat",
+        "Senhati"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 103,
+    "constituency_name": "Khulna-5",
+    "division": "Khulna",
+    "district": "Khulna",
+    "area": {
+      "upazila": [
+        "Dumuria",
+        "Phultala"
+      ],
+      "union": [
+        "Atra Gilatala"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 104,
+    "constituency_name": "Khulna-6",
+    "division": "Khulna",
+    "district": "Khulna",
+    "area": {
+      "upazila": [
+        "Koyra",
+        "Paikgachha"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 105,
+    "constituency_name": "Satkhira-1",
+    "division": "Khulna",
+    "district": "Satkhira",
+    "area": {
+      "upazila": [
+        "Kalaroa",
+        "Tala"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 106,
+    "constituency_name": "Satkhira-2",
+    "division": "Khulna",
+    "district": "Satkhira",
+    "area": {
+      "upazila": [
+        "Satkhira Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 107,
+    "constituency_name": "Satkhira-3",
+    "division": "Khulna",
+    "district": "Satkhira",
+    "area": {
+      "upazila": [
+        "Assasuni",
+        "Debhata"
+      ],
+      "union": [
+        "Bhara Simla",
+        "Champaphul",
+        "Nalta",
+        "Tarali"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 108,
+    "constituency_name": "Satkhira-4",
+    "division": "Khulna",
+    "district": "Satkhira",
+    "area": {
+      "upazila": [
+        "Shyamnagar"
+      ],
+      "union": [
+        "Bishnupur",
+        "Dakshin Sreepur",
+        "Dhalbaria",
+        "Krishnanagar",
+        "Kushlia",
+        "Mathureshpur",
+        "Mautala",
+        "Ratanpur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 109,
+    "constituency_name": "Barguna-1",
+    "division": "Barisal",
+    "district": "Barguna",
+    "area": {
+      "upazila": [
+        "Barguna Sadar",
+        "Amtali",
+        "Taltali"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 110,
+    "constituency_name": "Barguna-2",
+    "division": "Barisal",
+    "district": "Barguna",
+    "area": {
+      "upazila": [
+        "Bamna",
+        "Patharghata",
+        "Betagi"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 111,
+    "constituency_name": "Patuakhali-1",
+    "division": "Barisal",
+    "district": "Patuakhali",
+    "area": {
+      "upazila": [
+        "Patuakhali Sadar",
+        "Mirzaganj",
+        "Dumki"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 112,
+    "constituency_name": "Patuakhali-2",
+    "division": "Barisal",
+    "district": "Patuakhali",
+    "area": {
+      "upazila": [
+        "Bauphal"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 113,
+    "constituency_name": "Patuakhali-3",
+    "division": "Barisal",
+    "district": "Patuakhali",
+    "area": {
+      "upazila": [
+        "Dashmina",
+        "Galachipa"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 114,
+    "constituency_name": "Patuakhali-4",
+    "division": "Barisal",
+    "district": "Patuakhali",
+    "area": {
+      "upazila": [
+        "Kala Para",
+        "Rangabali"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 115,
+    "constituency_name": "Bhola-1",
+    "division": "Barisal",
+    "district": "Bhola",
+    "area": {
+      "upazila": [
+        "Bhola Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 116,
+    "constituency_name": "Bhola-2",
+    "division": "Barisal",
+    "district": "Bhola",
+    "area": {
+      "upazila": [
+        "Burhanuddin",
+        "Daulatkhan"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 117,
+    "constituency_name": "Bhola-3",
+    "division": "Barisal",
+    "district": "Bhola",
+    "area": {
+      "upazila": [
+        "Lalmohan",
+        "Tazumuddin"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 118,
+    "constituency_name": "Bhola-4",
+    "division": "Barisal",
+    "district": "Bhola",
+    "area": {
+      "upazila": [
+        "Char Fasson",
+        "Manpura"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 119,
+    "constituency_name": "Barisal-1",
+    "division": "Barisal",
+    "district": "Barisal",
+    "area": {
+      "upazila": [
+        "Agailjhara",
+        "Gaurnadi"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 120,
+    "constituency_name": "Barisal-2",
+    "division": "Barisal",
+    "district": "Barisal",
+    "area": {
+      "upazila": [
+        "Banari Para",
+        "Wazirpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 121,
+    "constituency_name": "Barisal-3",
+    "division": "Barisal",
+    "district": "Barisal",
+    "area": {
+      "upazila": [
+        "Babuganj",
+        "Muladi"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 122,
+    "constituency_name": "Barisal-4",
+    "division": "Barisal",
+    "district": "Barisal",
+    "area": {
+      "upazila": [
+        "Hizla",
+        "Mehendiganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 123,
+    "constituency_name": "Barisal-5",
+    "division": "Barisal",
+    "district": "Barisal",
+    "area": {
+      "upazila": [
+        "Barisal Sadar (Kotwali)"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 124,
+    "constituency_name": "Barisal-6",
+    "division": "Barisal",
+    "district": "Barisal",
+    "area": {
+      "upazila": [
+        "Bakerganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 125,
+    "constituency_name": "Jhalokati-1",
+    "division": "Barisal",
+    "district": "Jhalokati",
+    "area": {
+      "upazila": [
+        "Rajapur",
+        "Kanthalia"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 126,
+    "constituency_name": "Jhalokati-2",
+    "division": "Barisal",
+    "district": "Jhalokati",
+    "area": {
+      "upazila": [
+        "Jhalokati Sadar",
+        "Nalchity"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 127,
+    "constituency_name": "Pirojpur-1",
+    "division": "Barisal",
+    "district": "Pirojpur",
+    "area": {
+      "upazila": [
+        "Pirojpur Sadar",
+        "Nazirpur",
+        "Nesarabad (Swarupkati)"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 128,
+    "constituency_name": "Pirojpur-2",
+    "division": "Barisal",
+    "district": "Pirojpur",
+    "area": {
+      "upazila": [
+        "Bhandaria",
+        "Kawkhali",
+        "Zianagar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 129,
+    "constituency_name": "Pirojpur-3",
+    "division": "Barisal",
+    "district": "Pirojpur",
+    "area": {
+      "upazila": [
+        "Mathbaria"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 130,
+    "constituency_name": "Tangail-1",
+    "division": "Dhaka",
+    "district": "Tangail",
+    "area": {
+      "upazila": [
+        "Dhanbari",
+        "Madhupur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 131,
+    "constituency_name": "Tangail-2",
+    "division": "Dhaka",
+    "district": "Tangail",
+    "area": {
+      "upazila": [
+        "Bhuapur",
+        "Gopalpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 132,
+    "constituency_name": "Tangail-3",
+    "division": "Dhaka",
+    "district": "Tangail",
+    "area": {
+      "upazila": [
+        "Ghatail"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 133,
+    "constituency_name": "Tangail-4",
+    "division": "Dhaka",
+    "district": "Tangail",
+    "area": {
+      "upazila": [
+        "Kalihati"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 134,
+    "constituency_name": "Tangail-5",
+    "division": "Dhaka",
+    "district": "Tangail",
+    "area": {
+      "upazila": [
+        "Tangail Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 135,
+    "constituency_name": "Tangail-6",
+    "division": "Dhaka",
+    "district": "Tangail",
+    "area": {
+      "upazila": [
+        "Delduar",
+        "Nagarpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 136,
+    "constituency_name": "Tangail-7",
+    "division": "Dhaka",
+    "district": "Tangail",
+    "area": {
+      "upazila": [
+        "Mirzapur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 137,
+    "constituency_name": "Tangail-8",
+    "division": "Dhaka",
+    "district": "Tangail",
+    "area": {
+      "upazila": [
+        "Basail",
+        "Sakhipur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 138,
+    "constituency_name": "Jamalpur-1",
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "area": {
+      "upazila": [
+        "Bakshiganj",
+        "Dewanganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 139,
+    "constituency_name": "Jamalpur-2",
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "area": {
+      "upazila": [
+        "Islampur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 140,
+    "constituency_name": "Jamalpur-3",
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "area": {
+      "upazila": [
+        "Madarganj",
+        "Melandaha"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 141,
+    "constituency_name": "Jamalpur-4",
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "area": {
+      "upazila": [
+        "Sarishabari"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 142,
+    "constituency_name": "Jamalpur-5",
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "area": {
+      "upazila": [
+        "Jamalpur Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 143,
+    "constituency_name": "Sherpur-1",
+    "division": "Mymensingh",
+    "district": "Sherpur",
+    "area": {
+      "upazila": [
+        "Sherpur Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 144,
+    "constituency_name": "Sherpur-2",
+    "division": "Mymensingh",
+    "district": "Sherpur",
+    "area": {
+      "upazila": [
+        "Nakla",
+        "Nalitabari"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 145,
+    "constituency_name": "Sherpur-3",
+    "division": "Mymensingh",
+    "district": "Sherpur",
+    "area": {
+      "upazila": [
+        "Sreebardi",
+        "Jhenaigati"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 146,
+    "constituency_name": "Mymensingh-1",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Haluaghat",
+        "Dhobaura"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 147,
+    "constituency_name": "Mymensingh-2",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Phulpur",
+        "Tarakanda"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 148,
+    "constituency_name": "Mymensingh-3",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Gauripur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 149,
+    "constituency_name": "Mymensingh-4",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Mymensingh Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 150,
+    "constituency_name": "Mymensingh-5",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Muktagachha"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 151,
+    "constituency_name": "Mymensingh-6",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Fulbaria"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 152,
+    "constituency_name": "Mymensingh-7",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Trishal"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 153,
+    "constituency_name": "Mymensingh-8",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Ishwarganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 154,
+    "constituency_name": "Mymensingh-9",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Nandail"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 155,
+    "constituency_name": "Mymensingh-10",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Gaffargaon"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 156,
+    "constituency_name": "Mymensingh-11",
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "area": {
+      "upazila": [
+        "Bhaluka"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 157,
+    "constituency_name": "Netrokona-1",
+    "division": "Mymensingh",
+    "district": "Netrakona",
+    "area": {
+      "upazila": [
+        "Kalmakanda",
+        "Durgapur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 158,
+    "constituency_name": "Netrokona-2",
+    "division": "Mymensingh",
+    "district": "Netrakona",
+    "area": {
+      "upazila": [
+        "Netrokona Sadar",
+        "Barhatta"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 159,
+    "constituency_name": "Netrokona-3",
+    "division": "Mymensingh",
+    "district": "Netrakona",
+    "area": {
+      "upazila": [
+        "Atpara",
+        "Kendua"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 160,
+    "constituency_name": "Netrokona-4",
+    "division": "Mymensingh",
+    "district": "Netrakona",
+    "area": {
+      "upazila": [
+        "Khaliajuri",
+        "Madan",
+        "Mohanganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 161,
+    "constituency_name": "Netrokona-5",
+    "division": "Mymensingh",
+    "district": "Netrakona",
+    "area": {
+      "upazila": [
+        "Purbadhala"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 162,
+    "constituency_name": "Kishoreganj-1",
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "area": {
+      "upazila": [
+        "Hossainpur",
+        "Kishoreganj Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 163,
+    "constituency_name": "Kishoreganj-2",
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "area": {
+      "upazila": [
+        "Katiadi",
+        "Pakundia"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 164,
+    "constituency_name": "Kishoreganj-3",
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "area": {
+      "upazila": [
+        "Tarail",
+        "Karimganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 165,
+    "constituency_name": "Kishoreganj-4",
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "area": {
+      "upazila": [
+        "Austagram",
+        "Itna",
+        "Mithamain"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 166,
+    "constituency_name": "Kishoreganj-5",
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "area": {
+      "upazila": [
+        "Bajitpur",
+        "Nikli"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 167,
+    "constituency_name": "Kishoreganj-6",
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "area": {
+      "upazila": [
+        "Bhairab",
+        "Kuliar Char"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 168,
+    "constituency_name": "Manikganj-1",
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "area": {
+      "upazila": [
+        "Daulatpur",
+        "Ghior",
+        "Shibalaya"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 169,
+    "constituency_name": "Manikganj-2",
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "area": {
+      "upazila": [
+        "Harirampur",
+        "Singair"
+      ],
+      "union": [
+        "Bhararia",
+        "Hati Para",
+        "Putail"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 170,
+    "constituency_name": "Manikganj-3",
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "area": {
+      "upazila": [
+        "Saturia"
+      ],
+      "union": [
+        "Atigram",
+        "Betila Mitara",
+        "Dighi",
+        "Garpara",
+        "Jaigir",
+        "Krishnapur",
+        "Manikganj Paurashava",
+        "Nabagram"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 171,
+    "constituency_name": "Munshiganj-1",
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "area": {
+      "upazila": [
+        "Serajdikhan",
+        "Sreenagar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 172,
+    "constituency_name": "Munshiganj-2",
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "area": {
+      "upazila": [
+        "Lohajang",
+        "Tongibari"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 173,
+    "constituency_name": "Munshiganj-3",
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "area": {
+      "upazila": [
+        "Munshiganj Sadar",
+        "Gazaria"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 174,
+    "constituency_name": "Dhaka-1",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [
+        "Dohar",
+        "Nawabganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 175,
+    "constituency_name": "Dhaka-2",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [
+        "Keraniganj",
+        "Savar"
+      ],
+      "union": [
+        "Amin Bazar",
+        "Bhakurta",
+        "Tetuljhora",
+        "Ward No-55",
+        "Ward No-56 (Part)",
+        "Ward No-56 (part)",
+        "Ward No-57",
+        "Basta",
+        "Hazratpur",
+        "Kalatia",
+        "Kalindi",
+        "Ruhitpur",
+        "Sakta",
+        "Taranagar"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 176,
+    "constituency_name": "Dhaka-3",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [],
+      "union": [
+        "Aganagar",
+        "Konda",
+        "Subhadya (Part)",
+        "Tegharia",
+        "Zinjira"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 192,
+    "constituency_name": "Dhaka-19",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [
+        "Savar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 193,
+    "constituency_name": "Dhaka-20",
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "area": {
+      "upazila": [
+        "Dhamrai"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 194,
+    "constituency_name": "Gazipur-1",
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "area": {
+      "upazila": [
+        "Kaliakair"
+      ],
+      "union": [
+        "Basan",
+        "Kashimpur",
+        "Konabari"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 197,
+    "constituency_name": "Gazipur-4",
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "area": {
+      "upazila": [
+        "Kapasia"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 198,
+    "constituency_name": "Gazipur-5",
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "area": {
+      "upazila": [
+        "Kaliganj"
+      ],
+      "union": [
+        "Baria",
+        "Pubail"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 199,
+    "constituency_name": "Narsingdi-1",
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "area": {
+      "upazila": [],
+      "union": [
+        "Alokbali",
+        "Char Dighaldi",
+        "Chinishpur",
+        "Hajipur",
+        "Kanthalia",
+        "Karimpur",
+        "Madhabdi Paurashava",
+        "Mahishasura",
+        "Narsingdi Paurashava",
+        "Nazarpur",
+        "Nuralla Pur U/C",
+        "Paikar Char",
+        "Silmandi"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 200,
+    "constituency_name": "Narsingdi-2",
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "area": {
+      "upazila": [
+        "Palash"
+      ],
+      "union": [
+        "Amdia",
+        "Meher Para",
+        "Panchdona"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 201,
+    "constituency_name": "Narsingdi-3",
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "area": {
+      "upazila": [
+        "Shibpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 202,
+    "constituency_name": "Narsingdi-4",
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "area": {
+      "upazila": [
+        "Manohardi",
+        "Belabo"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 203,
+    "constituency_name": "Narsingdi-5",
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "area": {
+      "upazila": [
+        "Roypura"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 204,
+    "constituency_name": "Narayanganj-1",
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "area": {
+      "upazila": [
+        "Rupganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 205,
+    "constituency_name": "Narayanganj-2",
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "area": {
+      "upazila": [
+        "Araihazar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 206,
+    "constituency_name": "Narayanganj-3",
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "area": {
+      "upazila": [
+        "Sonargaon"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 207,
+    "constituency_name": "Narayanganj-4",
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "area": {
+      "upazila": [],
+      "union": [
+        "Siddirganj Paurashava",
+        "Fatullah (part)"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 208,
+    "constituency_name": "Narayanganj-5",
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "area": {
+      "upazila": [
+        "Bandar"
+      ],
+      "union": [
+        "Alir Tek",
+        "Gognagar",
+        "Narayanganj Paurashava"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 209,
+    "constituency_name": "Rajbari-1",
+    "division": "Dhaka",
+    "district": "Rajbari",
+    "area": {
+      "upazila": [
+        "Rajbari Sadar",
+        "Goalandaghat"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 210,
+    "constituency_name": "Rajbari-2",
+    "division": "Dhaka",
+    "district": "Rajbari",
+    "area": {
+      "upazila": [
+        "Balia Kandi",
+        "Pangsha"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 211,
+    "constituency_name": "Faridpur-1",
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "area": {
+      "upazila": [
+        "Alfadanga",
+        "Boalmari",
+        "Madhukhali"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 212,
+    "constituency_name": "Faridpur-2",
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "area": {
+      "upazila": [
+        "Nagarkanda",
+        "Saltha"
+      ],
+      "union": [
+        "Krishnapur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 213,
+    "constituency_name": "Faridpur-3",
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "area": {
+      "upazila": [
+        "Faridpur Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 214,
+    "constituency_name": "Faridpur-4",
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "area": {
+      "upazila": [
+        "Bhanga",
+        "Char Bhadrasan"
+      ],
+      "union": [
+        "Akter Char",
+        "Bhashanchar",
+        "Char Bishnupur",
+        "Char Manair",
+        "Char Nasirpur",
+        "Dheukhali",
+        "Narikelbaria",
+        "Sadarpur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 215,
+    "constituency_name": "Gopalganj-1",
+    "division": "Dhaka",
+    "district": "Gopalganj",
+    "area": {
+      "upazila": [
+        "Muksudpur"
+      ],
+      "union": [
+        "Kashiani",
+        "Maheshpur",
+        "Mamudpur",
+        "Parulia",
+        "Rajpat",
+        "Ratail",
+        "Sajail"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 216,
+    "constituency_name": "Gopalganj-2",
+    "division": "Dhaka",
+    "district": "Gopalganj",
+    "area": {
+      "upazila": [
+        "Gopalganj Sadar"
+      ],
+      "union": [
+        "Bethuri",
+        "Fukura",
+        "Hatiara",
+        "Nijamkandi",
+        "Orakandi",
+        "Puisur",
+        "Singa"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 217,
+    "constituency_name": "Gopalganj-3",
+    "division": "Dhaka",
+    "district": "Gopalganj",
+    "area": {
+      "upazila": [
+        "Kotali Para",
+        "Tungi Para"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 218,
+    "constituency_name": "Madaripur-1",
+    "division": "Dhaka",
+    "district": "Madaripur",
+    "area": {
+      "upazila": [
+        "Shib Char"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 219,
+    "constituency_name": "Madaripur-2",
+    "division": "Dhaka",
+    "district": "Madaripur",
+    "area": {
+      "upazila": [
+        "Rajoir"
+      ],
+      "union": [
+        "Bahadurpur",
+        "Chilar Char",
+        "Dhurail",
+        "Dudkhali",
+        "Kalikapur",
+        "Kunia",
+        "Madaripur Paurashava",
+        "Panchkhola",
+        "Pearpur",
+        "Rasti",
+        "Sirkhara"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 220,
+    "constituency_name": "Madaripur-3",
+    "division": "Dhaka",
+    "district": "Madaripur",
+    "area": {
+      "upazila": [
+        "Kalkini"
+      ],
+      "union": [
+        "Khoajpur",
+        "Jhaudi",
+        "Ghatmajhi",
+        "Mustafapur",
+        "Kendua"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 221,
+    "constituency_name": "Shariatpur-1",
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "area": {
+      "upazila": [
+        "Shariatpur Sadar",
+        "Zanjira"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 222,
+    "constituency_name": "Shariatpur-2",
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "area": {
+      "upazila": [
+        "Naria"
+      ],
+      "union": [
+        "Arshi Nagar",
+        "Char Bhaga",
+        "Char Census",
+        "Char Kumaria",
+        "Dhakhin Tarabunia",
+        "Digar Mahishkhali",
+        "Kachikata",
+        "Sakhipur",
+        "Tarabunia"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 223,
+    "constituency_name": "Shariatpur-3",
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "area": {
+      "upazila": [
+        "Gosairhat",
+        "Damudya"
+      ],
+      "union": [
+        "Sakhipur",
+        "Chhaygaon",
+        "Bhedarganj Paurashava",
+        "Mahisar",
+        "Narayanpur",
+        "Rambhadrapur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 224,
+    "constituency_name": "Sunamganj-1",
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "area": {
+      "upazila": [
+        "Dharampasha",
+        "Tahirpur",
+        "Jamalganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 225,
+    "constituency_name": "Sunamganj-2",
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "area": {
+      "upazila": [
+        "Derai",
+        "Sulla"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 226,
+    "constituency_name": "Sunamganj-3",
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "area": {
+      "upazila": [
+        "Jagannathpur",
+        "Dakshin Sunamganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 227,
+    "constituency_name": "Sunamganj-4",
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "area": {
+      "upazila": [
+        "Bishwambarpur",
+        "Sunamganj Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 228,
+    "constituency_name": "Sunamganj-5",
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "area": {
+      "upazila": [
+        "Chhatak",
+        "Dowarabazar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 229,
+    "constituency_name": "Sylhet-1",
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "area": {
+      "upazila": [
+        "Sylhet Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 230,
+    "constituency_name": "Sylhet-2",
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "area": {
+      "upazila": [
+        "Bishwanath",
+        "Osmani Nagar",
+        "Balaganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 231,
+    "constituency_name": "Sylhet-3",
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "area": {
+      "upazila": [
+        "Dakshin Surma",
+        "Fenchuganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 232,
+    "constituency_name": "Sylhet-4",
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "area": {
+      "upazila": [
+        "Gowainghat",
+        "Jaintiapur",
+        "Companiganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 233,
+    "constituency_name": "Sylhet-5",
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "area": {
+      "upazila": [
+        "Kanaighat",
+        "Zakiganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 234,
+    "constituency_name": "Sylhet-6",
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "area": {
+      "upazila": [
+        "Beani Bazar",
+        "Golabganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 235,
+    "constituency_name": "Moulvibazar-1",
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "area": {
+      "upazila": [
+        "Barlekha",
+        "Juri"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 236,
+    "constituency_name": "Moulvibazar-2",
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "area": {
+      "upazila": [
+        "Kulaura"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 237,
+    "constituency_name": "Moulvibazar-3",
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "area": {
+      "upazila": [
+        "Maulvi Bazar Sadar",
+        "Rajnagar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 238,
+    "constituency_name": "Moulvibazar-4",
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "area": {
+      "upazila": [
+        "Sreemangal",
+        "Kamalganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 239,
+    "constituency_name": "Habiganj-1",
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "area": {
+      "upazila": [
+        "Nabiganj",
+        "Bahubal"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 240,
+    "constituency_name": "Habiganj-2",
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "area": {
+      "upazila": [
+        "Ajmiriganj",
+        "Baniachong"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 241,
+    "constituency_name": "Habiganj-3",
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "area": {
+      "upazila": [
+        "Habiganj Sadar",
+        "Lakhai"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 242,
+    "constituency_name": "Habiganj-4",
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "area": {
+      "upazila": [
+        "Chunarughat",
+        "Madhabpur"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 243,
+    "constituency_name": "Brahamanbaria-1",
+    "division": "Chittagong",
+    "district": "Brahamanbaria",
+    "area": {
+      "upazila": [
+        "Nasirnagar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 244,
+    "constituency_name": "Brahamanbaria-2",
+    "division": "Chittagong",
+    "district": "Brahamanbaria",
+    "area": {
+      "upazila": [
+        "Ashuganj",
+        "Sarail"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 245,
+    "constituency_name": "Brahamanbaria-3",
+    "division": "Chittagong",
+    "district": "Brahamanbaria",
+    "area": {
+      "upazila": [
+        "Brahmanbaria Sadar",
+        "Bijoynagar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 246,
+    "constituency_name": "Brahamanbaria-4",
+    "division": "Chittagong",
+    "district": "Brahamanbaria",
+    "area": {
+      "upazila": [
+        "Akhaura",
+        "Kasba"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 247,
+    "constituency_name": "Brahamanbaria-5",
+    "division": "Chittagong",
+    "district": "Brahamanbaria",
+    "area": {
+      "upazila": [
+        "Nabinagar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 248,
+    "constituency_name": "Brahamanbaria-6",
+    "division": "Chittagong",
+    "district": "Brahamanbaria",
+    "area": {
+      "upazila": [
+        "Banchharampur",
+        "Nabinagar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 249,
+    "constituency_name": "Comilla-1",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Daudkandi",
+        "Meghna"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 250,
+    "constituency_name": "Comilla-2",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Homna",
+        "Titas"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 251,
+    "constituency_name": "Comilla-3",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Muradnagar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 252,
+    "constituency_name": "Comilla-4",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Debidwar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 253,
+    "constituency_name": "Comilla-5",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Brahman Para",
+        "Burichang"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 254,
+    "constituency_name": "Comilla-6",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Comilla Adarsha Sadar"
+      ],
+      "union": [
+        "Comilla Paurashava",
+        "Comilla Cantonment"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 255,
+    "constituency_name": "Comilla-7",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Chandina"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 256,
+    "constituency_name": "Comilla-8",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Barura"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 257,
+    "constituency_name": "Comilla-9",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Laksam",
+        "Manoharganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 258,
+    "constituency_name": "Comilla-10",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Comilla Sadar Dakshin",
+        "Lalmai",
+        "Nangalkot"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 259,
+    "constituency_name": "Comilla-11",
+    "division": "Chittagong",
+    "district": "Comilla",
+    "area": {
+      "upazila": [
+        "Chauddagram"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 260,
+    "constituency_name": "Chandpur-1",
+    "division": "Chittagong",
+    "district": "Chandpur",
+    "area": {
+      "upazila": [
+        "Kachua"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 261,
+    "constituency_name": "Chandpur-2",
+    "division": "Chittagong",
+    "district": "Chandpur",
+    "area": {
+      "upazila": [
+        "Matlab Uttar",
+        "Matlab Dakshin"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 262,
+    "constituency_name": "Chandpur-3",
+    "division": "Chittagong",
+    "district": "Chandpur",
+    "area": {
+      "upazila": [
+        "Chandpur Sadar",
+        "Haim Char"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 263,
+    "constituency_name": "Chandpur-4",
+    "division": "Chittagong",
+    "district": "Chandpur",
+    "area": {
+      "upazila": [
+        "Faridganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 264,
+    "constituency_name": "Chandpur-5",
+    "division": "Chittagong",
+    "district": "Chandpur",
+    "area": {
+      "upazila": [
+        "Hajiganj",
+        "Shahrasti"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 265,
+    "constituency_name": "Feni-1",
+    "division": "Chittagong",
+    "district": "Feni",
+    "area": {
+      "upazila": [
+        "Parshuram",
+        "Chhagalnaiya",
+        "Fulgazi"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 266,
+    "constituency_name": "Feni-2",
+    "division": "Chittagong",
+    "district": "Feni",
+    "area": {
+      "upazila": [
+        "Feni Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 267,
+    "constituency_name": "Feni-3",
+    "division": "Chittagong",
+    "district": "Feni",
+    "area": {
+      "upazila": [
+        "Sonagazi",
+        "Daganbhuiyan"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 268,
+    "constituency_name": "Noakhali-1",
+    "division": "Chittagong",
+    "district": "Noakhali",
+    "area": {
+      "upazila": [
+        "Chatkhil"
+      ],
+      "union": [
+        "Amisha Para",
+        "Chashirhat",
+        "Deoti",
+        "Jayag",
+        "Nadana",
+        "Sonaimuri Paurashava",
+        "Sonapur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 269,
+    "constituency_name": "Noakhali-2",
+    "division": "Chittagong",
+    "district": "Noakhali",
+    "area": {
+      "upazila": [
+        "Senbagh"
+      ],
+      "union": [
+        "Ambarnagar",
+        "Baragaon",
+        "Bazra",
+        "Nateshwar"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 270,
+    "constituency_name": "Noakhali-3",
+    "division": "Chittagong",
+    "district": "Noakhali",
+    "area": {
+      "upazila": [
+        "Begumganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 271,
+    "constituency_name": "Noakhali-4",
+    "division": "Chittagong",
+    "district": "Noakhali",
+    "area": {
+      "upazila": [
+        "Subarnachar",
+        "Noakhali Sadar (Sudharam)"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 272,
+    "constituency_name": "Noakhali-5",
+    "division": "Chittagong",
+    "district": "Noakhali",
+    "area": {
+      "upazila": [
+        "Companiganj",
+        "Kabirhat"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 273,
+    "constituency_name": "Noakhali-6",
+    "division": "Chittagong",
+    "district": "Noakhali",
+    "area": {
+      "upazila": [
+        "Hatiya"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 274,
+    "constituency_name": "Lakshmipur-1",
+    "division": "Chittagong",
+    "district": "Lakshmipur",
+    "area": {
+      "upazila": [
+        "Ramganj"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 275,
+    "constituency_name": "Lakshmipur-2",
+    "division": "Chittagong",
+    "district": "Lakshmipur",
+    "area": {
+      "upazila": [
+        "Roypur"
+      ],
+      "union": [
+        "Basikpur",
+        "Char Ruhita",
+        "Dakshin Hamchadi",
+        "Dalal Bazar",
+        "Parbatinagar",
+        "Shak Char",
+        "Tum Char",
+        "Uttar Hamchadi"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 276,
+    "constituency_name": "Lakshmipur-3",
+    "division": "Chittagong",
+    "district": "Lakshmipur",
+    "area": {
+      "upazila": [],
+      "union": [
+        "Bangakha",
+        "Bhabaniganj",
+        "Chandraganj",
+        "Char Ramani Mohan",
+        "Charsai",
+        "Datta Para",
+        "Dighali",
+        "Hajir Para",
+        "Kushakhali",
+        "Laharkandi",
+        "Lakshmipur Paurashava",
+        "Mandari",
+        "Tiariganj",
+        "Uttar Joypur"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 277,
+    "constituency_name": "Lakshmipur-4",
+    "division": "Chittagong",
+    "district": "Lakshmipur",
+    "area": {
+      "upazila": [
+        "Kamalnagar",
+        "Ramgati"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 278,
+    "constituency_name": "Chittagong-1",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Mirsharai"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 279,
+    "constituency_name": "Chittagong-2",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Fatikchhari"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 280,
+    "constituency_name": "Chittagong-3",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Sandwip"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 281,
+    "constituency_name": "Chittagong-4",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Sitakunda"
+      ],
+      "union": [],
+      "ward": [
+        "Ward No-09 (Part)",
+        "Ward No-09 (Part)",
+        "Ward No-10"
+      ]
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 282,
+    "constituency_name": "Chittagong-5",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Hathazari"
+      ],
+      "union": [],
+      "ward": [
+        "Ward No-01",
+        "Ward No-02"
+      ]
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 283,
+    "constituency_name": "Chittagong-6",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Raozan"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 284,
+    "constituency_name": "Chittagong-7",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Rangunia"
+      ],
+      "union": [
+        "Sreepur Kharandwip"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 285,
+    "constituency_name": "Chittagong-8",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Boalkhali"
+      ],
+      "union": [],
+      "ward": [
+        "Ward No-03",
+        "Ward No-04",
+        "Ward No-05",
+        "Ward No-06",
+        "Ward No-07"
+      ]
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 286,
+    "constituency_name": "Chittagong-9",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "Ward No-15 (Part)",
+        "Ward No-16",
+        "Ward No-17",
+        "Ward No-18",
+        "Ward No-19",
+        "Ward No-20",
+        "Ward No-21",
+        "Ward No-22",
+        "Ward No-23",
+        "Ward No-31",
+        "Ward No-32",
+        "Ward No-33",
+        "Ward No-34",
+        "Ward No-35 (part)",
+        "Ward No-35 (part)"
+      ]
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 287,
+    "constituency_name": "Chittagong-10",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "Ward No-08 (part)",
+        "Ward No-08 (part)",
+        "Ward No-09 (Part)",
+        "Ward No-09 (Part)",
+        "Ward No-10",
+        "Ward No-11 (Part)",
+        "Ward No-11 (Part)",
+        "Ward No-12 (Part)",
+        "Ward No-12 (Part)",
+        "Ward No-13",
+        "Ward No-14",
+        "Ward No-24 (part)",
+        "Ward No-24 (part)",
+        "Ward No-25",
+        "Ward No-26"
+      ]
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 288,
+    "constituency_name": "Chittagong-11",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [],
+      "union": [],
+      "ward": [
+        "Ward No-27",
+        "Ward No-28",
+        "Ward No-29",
+        "Ward No-30 (Part)",
+        "Ward No-30 (Part)",
+        "Ward No-36 (Part)",
+        "Ward No-36 (Part)",
+        "Ward No-37",
+        "Ward No-38",
+        "Ward No-39 (Part)",
+        "Ward No-39 (Part)",
+        "Ward No-40",
+        "Ward No-41"
+      ]
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 289,
+    "constituency_name": "Chittagong-12",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [],
+      "union": [
+        "Asia",
+        "Baralia",
+        "Bhatikhain",
+        "Chanhara",
+        "Dakhin D.bhurshi",
+        "Dhalghat",
+        "Habilas Dwip",
+        "Haidgaon",
+        "Janglukhain",
+        "Jiri",
+        "Kachuai",
+        "Kasiais",
+        "Kelishahar",
+        "Kharana",
+        "Kolagaon",
+        "Kusumpura",
+        "Patiya Paurashava",
+        "Sobhandandi"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 290,
+    "constituency_name": "Chittagong-13",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [],
+      "union": [
+        "Anowara",
+        "Karnaphuli"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 291,
+    "constituency_name": "Chittagong-14",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Chandanaish"
+      ],
+      "union": [
+        "Bazalia",
+        "Dharmapur",
+        "Kaliais",
+        "Keochia",
+        "Khagaria",
+        "Puranagar"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 292,
+    "constituency_name": "Chittagong-15",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Lohagara"
+      ],
+      "union": [
+        "Amilais",
+        "Charati",
+        "Dhemsa",
+        "Eochia",
+        "Kanchana",
+        "Madarsa",
+        "Nalua",
+        "Paschim Dhemsa",
+        "Sadaha",
+        "Satkania",
+        "Satkania Paurashava",
+        "Sonakania"
+      ],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 293,
+    "constituency_name": "Chittagong-16",
+    "division": "Chittagong",
+    "district": "Chittagong",
+    "area": {
+      "upazila": [
+        "Banshkhali"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 294,
+    "constituency_name": "Cox's Bazar-1",
+    "division": "Chittagong",
+    "district": "Cox's Bazar",
+    "area": {
+      "upazila": [
+        "Chakaria",
+        "Pekua"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 295,
+    "constituency_name": "Cox's Bazar-2",
+    "division": "Chittagong",
+    "district": "Cox's Bazar",
+    "area": {
+      "upazila": [
+        "Kutubdia",
+        "Maheshkhali"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 296,
+    "constituency_name": "Cox's Bazar-3",
+    "division": "Chittagong",
+    "district": "Cox's Bazar",
+    "area": {
+      "upazila": [
+        "Cox's Bazar Sadar",
+        "Ramu"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 297,
+    "constituency_name": "Cox's Bazar-4",
+    "division": "Chittagong",
+    "district": "Cox's Bazar",
+    "area": {
+      "upazila": [
+        "Ukhia",
+        "Teknaf"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 298,
+    "constituency_name": "Khagrachari",
+    "division": "Chittagong",
+    "district": "Khagrachhari",
+    "area": {
+      "upazila": [
+        "Khagrachhari Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 299,
+    "constituency_name": "Rangamati",
+    "division": "Chittagong",
+    "district": "Rangamati",
+    "area": {
+      "upazila": [
+        "Rangamati Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  },
+  {
+    "complete": "yes",
+    "constituency_no": 300,
+    "constituency_name": "Bandarban",
+    "division": "Chittagong",
+    "district": "Bandarban",
+    "area": {
+      "upazila": [
+        "Bandarban Sadar"
+      ],
+      "union": [],
+      "ward": []
+    }
+  }
+]
